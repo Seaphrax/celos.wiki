@@ -7,9 +7,8 @@
 <div id="general">
 
 # General:
-* [CelOS related websites]()
+* [CelOS related websites + Discussion channels](https://github.com/Cobweb-Development/celos/wiki/CelOS-Related-websites)
 * [CelOS help]()
-* [CelOS Discussion channels]()
 
 </div>
 
@@ -18,9 +17,6 @@
 <div id="development">
 
 # Development:
-* [Development channels]()
-
-## Release Roadmaps
 * [CelOS 1 - Status, Roadmap & Features](https://github.com/Cobweb-Development/celos/wiki/CelOS-1---Status,-Roadmap-&-Features)
 
 </div>
