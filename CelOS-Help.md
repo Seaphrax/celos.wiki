@@ -2,6 +2,8 @@
 * [Useful websites](#websites)
 * [Discussion channels](#discussion)
 
+<hr>
+
 <div id="websites">
 
 ### Useful websites:
@@ -10,6 +12,8 @@
 * [Flatpak website](https://flatpak.org/) - CelOS uses Flatpak as its main package manager, and so any Flatpak related issue could potentially be mentioned around the Flatpak GitHub (found on the website)
 
 </div>
+
+<hr>
 
 <div id="discussion">
 
