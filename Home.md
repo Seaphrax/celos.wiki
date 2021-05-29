@@ -8,7 +8,7 @@
 
 # General:
 * [CelOS related websites + Discussion channels](https://github.com/Cobweb-Development/celos/wiki/CelOS-Related-websites)
-* [CelOS help]()
+* [CelOS help](https://github.com/Cobweb-Development/celos/wiki/CelOS-Help)
 
 </div>
 
