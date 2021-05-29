@@ -8,7 +8,7 @@
 ### Related websites:
 * [Official CelOS website](https://cob-web.xyz/celos/)
 * [Official Discord discussion](https://cob-web.xyz/discord/)
-* [Updates are occasionally posted on Twitter](https://twitter.com/whyadamsalt/)
+* [Twitter updates](https://twitter.com/whyadamsalt/)
 * [My blog](https://whyadamsalt.github.io)
 
 </div>
