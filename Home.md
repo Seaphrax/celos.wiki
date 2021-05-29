@@ -2,9 +2,11 @@
 * [General](#general)
 * [Development & Roadmaps](#development)
 
+<hr>
+
 <div id="general">
 
-# General
+# General:
 * [CelOS related websites]()
 * [CelOS help]()
 * [CelOS Discussion channels]()
@@ -15,10 +17,10 @@
 
 <div id="development">
 
-# Development
+# Development:
 * [Development channels]()
 
-#### Release Roadmaps
-* [CelOS 1 - Status & Roadmap]()
+## Release Roadmaps
+* [CelOS 1 - Status, Roadmap & Features](https://github.com/Cobweb-Development/celos/wiki/CelOS-1---Status,-Roadmap-&-Features)
 
 </div>
