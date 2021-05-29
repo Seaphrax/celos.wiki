@@ -1,4 +1,4 @@
-# CelOS Related websites
+# Related websites for CelOS and its development
 * [Related websites](#related-sites)
 
 <div id="related-sites">
