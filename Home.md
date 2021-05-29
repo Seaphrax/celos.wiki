@@ -1,4 +1,4 @@
-# Welcome to the CelOS wiki!
+# Welcome to the official Wiki for CelOS
 * [General](#general)
 * [Development & Roadmaps](#development)
 
