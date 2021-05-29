@@ -7,6 +7,7 @@
 # General
 * [CelOS related websites]()
 * [CelOS help]()
+* [CelOS Discussion channels]()
 
 </div>
 
