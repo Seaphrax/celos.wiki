@@ -48,6 +48,7 @@ CelOS 1 is the first version of the CelOS Linux Distribution and so we will outl
 * [Translate Ubiquity slides](https://github.com/Cobweb-Development/celos/issues/12) - Slides in ubiquity-slideshow need to be translated into native languages.
 * [Hide some Ubuntu application icons](https://github.com/Cobweb-Development/celos/issues/11) - Livepatch and support icons need to be hidden.
 * [GRUB still says Ubuntu](https://github.com/Cobweb-Development/celos/issues/9) - The GRUB still says "Ubuntu" rather than "CelOS 1"
+* [Change default shell to ZSH](https://github.com/Cobweb-Development/celos/issues/20) - Change the default shell to ZSH with some plugins to improve upon the experience.
 
 #### Completed tasks and issues:
 
