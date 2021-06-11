@@ -22,7 +22,7 @@ This is the official roadmap for the release of CelOS 1. The dates laid out in t
 | Dates                  | Tasks                                                                                                                                                                                                                                                                        |
 |------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | June 2021              | Minor issues and tasks within CelOS will be worked upon, along with  this there will be some basic feature enhancements to the system.                                                                                                                                       |
-| July 2021              | At this stage we will be releasing `CelOS 1 [Beta v2.0]` as we will be recreating the distribution from Ubuntu source again. During this stage we will be tackling more urgent issues present within CelOS, such as GRUB being unable to install itself on UEFI systems.     |
+| July 2021 (Finished)              | At this stage we will be releasing `CelOS 1 [Beta v2.0]` as we will be recreating the distribution from Ubuntu source again. During this stage we will be tackling more urgent issues present within CelOS, such as GRUB being unable to install itself on UEFI systems.     |
 | September-October 2021 | Towards the end of September or October we should be at a stage to release the first "release candidate" for CelOS 1, this will come after many bug fixes and enhancements to the system.                                                                                    |
 | January 2022           | We will begin testing CelOS 1 on hardware for issues present within the distribution, and we will release patches to the release candidate if any are present. Along with this we will continue to work on translating slides from ubiquity-slideshow into native languages. |
 | April 2022:            | Once we feel that we have adequately tested CelOS 1, we will then release this version of the distribution!                                                                                                                                                                  |
@@ -40,9 +40,6 @@ CelOS 1 is the first version of the CelOS Linux Distribution and so we will outl
 
 #### Outstanding tasks and issues:
 
-* [UEFI Support](https://github.com/Cobweb-Development/celos/issues/18) - As of right now the distribution is unable to install GRUB on UEFI systems due to a bug, and so CelOS is unable to boot.
-* [Remove gnome-greeter](https://github.com/Cobweb-Development/celos/issues/13) - I wish to remove the GNOME greeter on first login as it has Ubuntu branding.
-* [Install flatseal](https://github.com/Cobweb-Development/celos/issues/17) - Flatseal will be detrimental to CelOS, as it is a GUI flatpak permissions manager, which allows users to modify the permissions of applications installed upon their system
 * [Display warning when installing via apt](https://github.com/Cobweb-Development/celos/issues/19) - When installing an application from apt in the terminal, a warning will pop-up first stating that Flatpak is preferred due to sandboxing.
 * [Ubuntu logo on Ubiquity installer](https://github.com/Cobweb-Development/celos/issues/15) - There is an image with an Ubuntu logo present in the Ubiquity installer, this image will need to be modified to remove this logo.
 * [Translate Ubiquity slides](https://github.com/Cobweb-Development/celos/issues/12) - Slides in ubiquity-slideshow need to be translated into native languages.
@@ -58,5 +55,8 @@ CelOS 1 is the first version of the CelOS Linux Distribution and so we will outl
 * [GDM Customisations](https://github.com/Cobweb-Development/celos/issues/6) - GDM should have the default GNOME colour scheme rather than the Yaru colour scheme.
 * [Update Ubiquity](https://github.com/Cobweb-Development/celos/issues/5) - Update the CelOS installer to display information relevant to CelOS
 * [Remove ubuntu-greeter](https://github.com/Cobweb-Development/celos/issues/10) - Remove the Ubuntu greeter
+* [UEFI Support](https://github.com/Cobweb-Development/celos/issues/18) - As of right now the distribution is unable to install GRUB on UEFI systems due to a bug, and so CelOS is unable to boot.
+* [Remove gnome-greeter](https://github.com/Cobweb-Development/celos/issues/13) - I wish to remove the GNOME greeter on first login as it has Ubuntu branding.
+* [Install flatseal](https://github.com/Cobweb-Development/celos/issues/17) - Flatseal will be detrimental to CelOS, as it is a GUI flatpak permissions manager, which allows users to modify the permissions of applications installed upon their system
 
 </div>
