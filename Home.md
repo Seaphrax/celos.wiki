@@ -22,6 +22,8 @@
 
 </div>
 
+<hr>
+
 <div id="faqs">
 
 ### Help & FAQs
