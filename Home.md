@@ -1,6 +1,7 @@
 # Welcome to the official Wiki for CelOS
 * [General](#general)
 * [Development & Roadmaps](#development)
+* [Help & FAQs](#faqs)
 
 <hr>
 
@@ -18,5 +19,12 @@
 
 ### Development:
 * [CelOS 1 - Status, Roadmap & Features](https://github.com/Cobweb-Development/celos/wiki/CelOS-1---Status,-Roadmap-&-Features)
+
+</div>
+
+<div id="faqs">
+
+### Help & FAQs
+* [How to install drivers without any WiFi drivers present?]()
 
 </div>
