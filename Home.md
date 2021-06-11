@@ -25,6 +25,6 @@
 <div id="faqs">
 
 ### Help & FAQs
-* [How to install drivers without any WiFi drivers present?]()
+* [How to install drivers without any WiFi drivers present?](https://github.com/Cobweb-Development/celos/wiki/How-to-install-drivers-(without-WiFi))
 
 </div>
