@@ -40,12 +40,9 @@ CelOS 1 is the first version of the CelOS Linux Distribution and so we will outl
 
 #### Outstanding tasks and issues:
 
-* [Display warning when installing via apt](https://github.com/Cobweb-Development/celos/issues/19) - When installing an application from apt in the terminal, a warning will pop-up first stating that Flatpak is preferred due to sandboxing.
-* [Ubuntu logo on Ubiquity installer](https://github.com/Cobweb-Development/celos/issues/15) - There is an image with an Ubuntu logo present in the Ubiquity installer, this image will need to be modified to remove this logo.
 * [Translate Ubiquity slides](https://github.com/Cobweb-Development/celos/issues/12) - Slides in ubiquity-slideshow need to be translated into native languages.
 * [Hide some Ubuntu application icons](https://github.com/Cobweb-Development/celos/issues/11) - Livepatch and support icons need to be hidden.
 * [GRUB still says Ubuntu](https://github.com/Cobweb-Development/celos/issues/9) - The GRUB still says "Ubuntu" rather than "CelOS 1"
-* [Change default shell to ZSH](https://github.com/Cobweb-Development/celos/issues/20) - Change the default shell to ZSH with some plugins to improve upon the experience.
 
 #### Completed tasks and issues:
 
@@ -58,5 +55,7 @@ CelOS 1 is the first version of the CelOS Linux Distribution and so we will outl
 * [UEFI Support](https://github.com/Cobweb-Development/celos/issues/18) - As of right now the distribution is unable to install GRUB on UEFI systems due to a bug, and so CelOS is unable to boot.
 * [Remove gnome-greeter](https://github.com/Cobweb-Development/celos/issues/13) - I wish to remove the GNOME greeter on first login as it has Ubuntu branding.
 * [Install flatseal](https://github.com/Cobweb-Development/celos/issues/17) - Flatseal will be detrimental to CelOS, as it is a GUI flatpak permissions manager, which allows users to modify the permissions of applications installed upon their system
+* [Ubuntu logo on Ubiquity installer](https://github.com/Cobweb-Development/celos/issues/15) - There is an image with an Ubuntu logo present in the Ubiquity installer, this image will need to be modified to remove this logo.
+* [Display warning when installing via apt](https://github.com/Cobweb-Development/celos/issues/19) - When installing an application from apt in the terminal, a warning will pop-up first stating that Flatpak is preferred due to sandboxing.
 
 </div>
