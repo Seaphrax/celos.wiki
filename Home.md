@@ -27,7 +27,8 @@
 <div id="faqs">
 
 ### Help & FAQs
-* [How to install drivers without any WiFi drivers present?](https://github.com/Cobweb-Development/celos/wiki/How-to-install-drivers-(without-WiFi))
+* [Unable to access files within applications / How to manage application permissions](https://github.com/Cobweb-Aclevo/celos/wiki/How-to-manage-permissions)
+* [How to install drivers without any WiFi drivers present](https://github.com/Cobweb-Development/celos/wiki/How-to-install-drivers-(without-WiFi))
 * [How to fix "error installing grub-efi-amd64-signed", causing grub-rescue post-installation](https://github.com/Cobweb-Development/celos/wiki/Error-installing-grub-efi-amd64-signed-during-system-installation)
 
 </div>
