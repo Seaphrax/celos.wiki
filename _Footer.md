@@ -1,0 +1,1 @@
+CelOS, A simple, easy-to-use Linux distribution for everyone | [Created by The Cob:web-Aclevo Group](https://discord.gg/z3GXvGtuek)
