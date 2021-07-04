@@ -1,0 +1,3 @@
+You might find that you are unable to access system files within applications installed via Flatpak, or contrastingly you might feel like an application has too many permissions. This is because the permissions for that application have been locked down to the bare minimum. CelOS provides some software from the Flathub repository, known as Flatseal, so that you are able to change and manage application permissions. 
+
+Flatseal is an easy-to-use graphical permissions manager for Flatpak. It allows you to edit application permissions with simple on/off switches.
