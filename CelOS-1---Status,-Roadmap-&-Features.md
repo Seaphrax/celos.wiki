@@ -43,6 +43,9 @@ CelOS 1 is the first version of the CelOS Linux Distribution and so we will outl
 * [Translate Ubiquity slides](https://github.com/Cobweb-Development/celos/issues/12) - Slides in ubiquity-slideshow need to be translated into native languages.
 * [Hide some Ubuntu application icons](https://github.com/Cobweb-Development/celos/issues/11) - Livepatch and support icons need to be hidden.
 * [GRUB still says Ubuntu](https://github.com/Cobweb-Development/celos/issues/9) - The GRUB still says "Ubuntu" rather than "CelOS 1"
+* [Add appindicator + minimise/maximise buttons](https://github.com/Cobweb-Aclevo/celos/issues/30) - Add minimise/maximise and appindicators to help improve the user experience.
+* [Change id in /etc/os-release](https://github.com/Cobweb-Aclevo/celos/issues/29)
+* [Minor changes to ubiquity installer](https://github.com/Cobweb-Aclevo/celos/issues/26)
 
 #### Completed tasks and issues:
 
